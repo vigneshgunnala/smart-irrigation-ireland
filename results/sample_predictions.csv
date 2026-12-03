@@ -1,0 +1,8 @@
+county,date,predicted_nir_next_day_mm,recommendation
+Cork,2024-12-30,0.38,SKIP
+Dublin,2024-12-30,0.51,SKIP
+Galway,2024-12-30,0.11,SKIP
+Kerry,2024-12-30,0.14,SKIP
+Limerick,2024-12-30,0.31,SKIP
+Mayo,2024-12-30,0.06,SKIP
+Waterford,2024-12-30,0.2,SKIP
